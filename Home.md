@@ -1,5 +1,7 @@
 # Benvenuto nel Consigliere di Stazione 📡
 
+[English](English) · [Quick Start in English](Quick-Start)
+
 Il Consigliere di Stazione nasce da un'idea semplice: avere nello shack un compagno che guarda i dati solari, osserva l'attività POTA e prova a dare un consiglio utile, senza spedire il registro QSO su servizi esterni.
 
 L'app funziona già come registro locale, pannello NOAA/POTA e assistente basato su regole. L'integrazione con Qwen e con il corpus tecnico RAG è facoltativa ed è ancora **in lavorazione**: quando entra in gioco un modello, l'interfaccia indica chiaramente quale percorso è stato usato.

@@ -9,6 +9,11 @@
 - [Requisiti](Requisiti)
 - [Problemi comuni](Problemi-comuni)
 
+## English
+
+- [Wiki home](English)
+- [Quick Start](Quick-Start)
+
 ---
 
 - [Release più recente](https://github.com/111blackeagle111/consigliere-di-stazione/releases/latest)
